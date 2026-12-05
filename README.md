@@ -99,5 +99,5 @@ No necesita instalar nada:
 
 ## ©️ Derechos
 
-© 2026 Silvana Guardia. El código de este sitio es de referencia.
+© 2027 Silvana Guardia. El código de este sitio es de referencia.
 Las ilustraciones, el personaje del gato de SilviData y los textos son de mi autoría: no se pueden usar ni reproducir sin mi permiso.
